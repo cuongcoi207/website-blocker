@@ -22,6 +22,8 @@ website-blocker/
 ├── LICENSE
 └── .gitignore
 
+```
+
 ## Cài đặt (Developer Mode)
 - Clone hoặc tải mã nguồn repository này về máy.
 - Mở Chrome và truy cập chrome://extensions/.
