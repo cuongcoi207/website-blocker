@@ -1,0 +1,20 @@
+```gitignore
+# macOS / Windows / Linux
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Packaging / build artifacts
+*.zip
+*.crx
+*.pem
+dist/
+
+# Logs
+*.log
+npm-debug.log*

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đã hết thời gian truy cập</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f8f9fa;
+      color: #202124;
+    }
+    .card {
+      text-align: center;
+      background: white;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      max-width: 420px;
+    }
+    .icon { font-size: 48px; margin-bottom: 16px; }
+    h1 { font-size: 22px; margin: 0 0 12px; color: #d93025; }
+    p { font-size: 15px; line-height: 1.5; color: #5f6368; margin: 0; }
+    .domain { font-weight: 700; color: #202124; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">⏳</div>
+    <h1>Đã hết thời gian truy cập!</h1>
+    <p>Bạn đã sử dụng hết số phút cho phép trong hôm nay đối với <span class="domain" id="domainText">trang web này</span>.</p>
+    <p style="margin-top: 12px; font-size: 13px;">Quyền truy cập sẽ tự động mở lại vào ngày mai.</p>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const domain = params.get('domain');
+    if (domain) {
+      document.getElementById('domainText').textContent = domain;
+    }
+  </script>
+</body>
+</html>
